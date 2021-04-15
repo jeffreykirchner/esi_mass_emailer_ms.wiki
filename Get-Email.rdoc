@@ -3,6 +3,7 @@ Endpoint:<br>
 <br>
 Date Format:<br>
 yyyy-mm-dd<br>
+<br>
 Example Response:<br>
 [
     {
@@ -51,4 +52,3 @@ Example Response:<br>
         "app": "Recruiter_prod",
         "timestamp": "04/15/2021 15:55:00 UTC"
     },
-
