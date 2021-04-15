@@ -1,0 +1,47 @@
+Example of making a send-email post request in Python/Django:<br>
+<br>
+This service is intended to be an internally facing API and uses basic user authentication.
+<br>
+<br>
+settings.py:<br>
+EMAIL_MS_HOST = 'http://localhost:8001'<br>
+EMAIL_MS_USER_NAME = 'some_user_name'<br>
+EMAIL_MS_PASSWORD = 'some_password'<br>
+
+
+def send_mass_email_service(user_list, message_subject, message_text, memo):
+    '''
+    send mass email through ESI mass pay service
+    returns : {mail_count:int, error_message:str}
+
+    :param user_list: List of users to email [{email:email, variables:[{name:""},{text:""}}, ]
+    :type user_list: List
+
+    :param message_subject : string subject header of message
+    :type message_subject
+
+    :param message_text : message template, variables : [first name]
+    :type message_text: string 
+    
+    :param memo : note about message's purpose
+    :type memo: string 
+
+    '''
+
+    data = {"user_list" : user_list,
+            "message_subject" : message_subject,
+            "message_text" : message_text,
+            "memo" : memo}
+
+    headers = {'Content-Type' : 'application/json', 'Accept' : 'application/json'}
+
+    request_result = requests.post(f'{settings.EMAIL_MS_HOST}/send-email/',
+                                   json=data,
+                                   auth=(str(settings.EMAIL_MS_USER_NAME), str(settings.EMAIL_MS_PASSWORD)),
+                                   headers=headers)
+    
+    if request_result.status_code == 500:        
+        logger.warning(f'send_mass_email_service error: {request_result}')
+        return {"mail_count":0, "error_message":"Mail service error"}
+   
+    return request_result.json()
