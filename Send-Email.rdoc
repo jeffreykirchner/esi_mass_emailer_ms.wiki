@@ -1,0 +1,33 @@
+Endpoint:
+/send-email/<br>
+<br>
+<br>
+When sending email the software will take an email template along with a list of users and variables that fill in the template.  The memo field is an internal note about he purpose of the email.
+<br>
+<br>
+Post Request Format:
+{
+  "user_list": [
+    {
+      "email": "sam@123.edu",
+      "variables": [
+        {
+          "name": "first name",
+          "text": "Sam"
+        }
+       ]
+    },
+    {
+      "email": "wise@123.edu",
+      "variables": [
+        {
+          "name": "first name",
+          "text": "Wise"
+        }
+       ]
+    }
+   ],
+  "message_subject": "You are invited to an experiment by the Economic Science Institute.",
+  "message_text": "[first name],\n\nYou are invited to an experiment by the Economic Science Institute.",
+  "memo": "Send invitations for session: 10342"
+}

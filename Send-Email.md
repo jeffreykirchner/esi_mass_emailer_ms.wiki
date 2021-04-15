@@ -1,2 +1,0 @@
-Endpoint:
-/send-email/<br>
