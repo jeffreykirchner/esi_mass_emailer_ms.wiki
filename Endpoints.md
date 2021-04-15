@@ -1,6 +1,4 @@
-ESI Mass Emailer Microservice
-
-Endpoints:<br>
+Endpoints:<br><br>
 /send-email/<br>
 /get-email/start_date/end_date<br>
 
