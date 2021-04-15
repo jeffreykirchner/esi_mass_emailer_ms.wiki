@@ -4,15 +4,15 @@ This service is intended to be an internally facing API and uses basic user auth
 <br>
 <br>
 settings.py:<br>
-EMAIL_MS_HOST='some_url'<br>
-EMAIL_MS_USER_NAME='some_user_name'<br>
-EMAIL_MS_PASSWORD='some_password'<br>
+ EMAIL_MS_HOST='some_url'
+ EMAIL_MS_USER_NAME='some_user_name'
+ EMAIL_MS_PASSWORD='some_password'
 <br>
-esi_mass_emailer.py:<br>
-import requests<br>
-from django.conf import settings<br>
-<br>
- def send_mass_email_service(user_list, message_subject, message_text, memo):<br>
+esi_mass_emailer.py:
+ import requests
+ from django.conf import settings
+
+ def send_mass_email_service(user_list, message_subject, message_text, memo):
     '''
     send mass email through ESI mass pay service
     returns {mail_count:int, error_message:str}
