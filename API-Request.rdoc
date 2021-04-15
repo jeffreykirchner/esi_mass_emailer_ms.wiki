@@ -12,7 +12,7 @@ esi_mass_emailer.py:<br>
 import requests<br>
 from django.conf import settings<br>
 <br>
-def send_mass_email_service(user_list, message_subject, message_text, memo):<br>
+ def send_mass_email_service(user_list, message_subject, message_text, memo):<br>
     '''
     send mass email through ESI mass pay service
     returns {mail_count:int, error_message:str}
