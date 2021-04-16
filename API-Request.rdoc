@@ -44,7 +44,6 @@ esi_mass_emailer.py:
                                    headers=headers)
     
     if request_result.status_code == 500:        
-        logger.warning(f'send_mass_email_service error: {request_result}')
         return {"mail_count":0, "error_message":"Mail service error"}
    
     return request_result.json()
