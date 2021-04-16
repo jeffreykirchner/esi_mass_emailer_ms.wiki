@@ -6,7 +6,7 @@ When sending email the software will take an email template along with a list of
 <br>
 <br>
 Post Request Format:
-{
+ {
   "user_list": [
     {
       "email": "sam@123.edu",
@@ -30,6 +30,6 @@ Post Request Format:
   "message_subject": "You are invited to an experiment by the Economic Science Institute.",
   "message_text": "[first name],\n\nYou are invited to an experiment by the Economic Science Institute.",
   "memo": "Send invitations for session: 10342"
-}
+ }
 
 Any additional key value pairs will also be stored and returned at the /get-email/ endpoint.<br>
