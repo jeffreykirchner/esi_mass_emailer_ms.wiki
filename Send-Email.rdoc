@@ -1,7 +1,6 @@
 Endpoint:
 /send-email/<br>
 <br>
-<br>
 When sending email the software will take an email template along with a list of users and variables that fill in the template.  The memo field is an internal note about he purpose of the email.
 <br>
 <br>
