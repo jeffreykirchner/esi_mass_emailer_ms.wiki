@@ -32,4 +32,4 @@ Post Request Format:
   "memo": "Send invitations for session: 10342"
  }
 
-Any additional key value pairs will also be stored and returned at the /get-email/ endpoint.<br>
+Any additional key-value pairs will also be stored and returned at the /get-email/ endpoint.<br>
