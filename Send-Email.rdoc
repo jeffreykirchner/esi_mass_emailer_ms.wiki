@@ -31,3 +31,5 @@ Post Request Format:
   "message_text": "[first name],\n\nYou are invited to an experiment by the Economic Science Institute.",
   "memo": "Send invitations for session: 10342"
 }
+
+Any additional key value pairs will also be stored and returned at the /get-email/ endpoint.<br>
